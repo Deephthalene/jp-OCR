@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# IDE / Tooling
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project
+# 영수증 샘플에는 개인정보가 있을 수 있으므로 git 제외
+samples/*
+!samples/.gitkeep
+
+# 추출 결과·로그
+output/
+logs/
+*.log
+
+# 환경변수 (API 키 등)
+.env
+.env.local
+.env.*.local
+
+# 모델 캐시 (있다면)
+models/
+*.gguf
+*.safetensors
